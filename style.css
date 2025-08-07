@@ -1,0 +1,280 @@
+* {
+    max-width: 100%;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.navigation {
+    align-items: center;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #000000;
+    margin-bottom: 10px;
+}
+
+header, h1 {
+    font-family: 'Lato', sans-serif;
+    padding-left: 10px;
+    font-weight: 900;
+    margin: 10px;
+}
+
+h1 {
+    color: black;
+}
+
+span {
+    color: #0065FC;
+}
+
+nav ul li a {
+    padding: 15px;
+    display: inline-block;
+    font-size: 14px;
+}
+
+nav ul li a:hover {
+    background-color: #0065FC;
+
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.left-header {
+    font-family: 'Lato', sans-serif;
+    font-size: 24px;
+    font-weight: 700;
+    color: #333;
+}
+
+.right-header {
+   display: flex;
+   align-items: center;
+   gap: 10px; 
+}
+
+.right-header h4 {
+  margin-right: 10px;
+  font-size: 14px;
+  font-family: 'Raleway', sans-serif;
+}
+
+.sosmed {
+    display: flex;
+    gap: 5px;
+    margin-right: 30px;
+}
+
+.sosmed a {
+    color: #333;
+    font-size: 18px;
+    transition: color 0.3s;
+}
+
+.sosmed a:hover {
+  color: #0065FC;
+}
+
+ul, li, a {
+    list-style: none;
+    text-decoration: none;
+    font-weight: 700;
+    font-family: 'Raleway', sans-serif;
+    color: black;
+    display: flex;
+    cursor: pointer;
+    margin-left: 5px;
+    color: white;
+}
+
+.search {
+    margin-right: 240px;
+}
+
+.search-btn {
+    background-color: #0065FC;
+    color: white;
+}
+
+i {
+    padding: 1px;
+}
+
+#trending {
+    padding: 30px;
+    background: linear-gradient(to bottom, #0065FC, #002B80);
+    border-radius: 10px;
+}
+
+#trending h2 {
+    font-family: 'Lato', sans-serif;
+    margin-bottom: 30px;
+    color: white;
+}
+
+.anime-card {
+    display: flex;
+    gap: 30px;
+    margin-bottom: 30px;
+    background-color: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    align-items: center;
+}
+
+.anime-card img {
+    width: 150px;
+    height: auto;
+    border-radius: 10px;
+    object-fit: cover; 
+}
+
+.anime-info h3 {
+    font-family: 'Lato', sans-serif;
+    font-size: 20px;
+    margin-bottom: 10px;
+}
+
+.anime-info p {
+    font-family: 'Raleway', sans-serif;
+    font-size: 14px;
+    color: #334155;
+    margin-bottom: 10px;
+    max-width: 500px;
+}
+
+.genre {
+    font-family: 'Raleway', sans-serif;
+    background-color: #0065FC;
+    color: white;
+    padding: 4px 8px;
+    margin-right: 5px;
+    font-size: 12px;
+    border-radius: 5px;
+    display: inline-block;
+}
+
+.content-wrapper {
+    display: flex;
+    justify-content: space-between;
+    max-width: 1200px;
+    margin: 0 auto;
+    gap: 20px;
+    padding: 20px;
+}
+
+main {
+    flex: 1;
+}
+
+.sidebar {
+    flex: 0 0 300px;
+    background-color: #f8f8f8;
+    padding: 20px;
+    border: 1px solid #ccc;
+    border-radius: 10px;
+}
+
+.sidebar h3 {
+    font-family: 'Lato', sans-serif;
+    margin-bottom: 20px;
+    color: #1e293b;
+}
+
+.rating-card {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 15px;
+}
+
+.rating-card img {
+    width: 60px;
+    height: 80px;
+    object-fit: cover;
+    border-radius: 5px;
+}
+
+.rating-card .rank {
+    font-size: 18px; 
+    font-weight: bold;
+    color: #0065FC;
+    width:20px;
+}
+
+.rating-card .info .title {
+    margin-bottom: 5px;
+}
+
+.rating-card .score {
+    color: #333;
+    font-size: 16px;
+    margin-left: 5px;
+    font-weight: bold;
+}
+
+.info .title a {
+    color: #000000;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 700;
+}
+
+.score i {
+    margin-right: 5px;
+    color: #facc15;
+}
+
+.dropdown {
+    position: relative;
+    display: inline-block;
+}
+
+.dropdown-menu {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    background-color: #ffffff;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    padding: 5px 0;
+    z-index: 99;
+    min-width: 150px;
+    display: none;
+}
+
+.dropdown:hover .dropdown-menu {
+    display: block;
+}
+
+.dropdown-menu li a {
+    padding: 8px 12px;
+    display: block;
+    font-size: 14px;
+    color: #333;
+    text-decoration: none;
+}
+
+.dropdown-menu li a:hover {
+    background-color: #0065FC;
+    color: white;
+}
+
+footer {
+  background-color: #000;
+  color: white;
+  text-align: center;
+  padding: 15px;
+  margin-top: 40px;
+  font-size: 14px;
+}
